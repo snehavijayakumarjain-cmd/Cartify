@@ -1,0 +1,83 @@
+/* ===== CART PAGE CONTAINER ===== */
+.cart-container {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+/* ===== EACH PRODUCT CARD ===== */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 15px;
+  margin-bottom: 20px;   /* ✅ THIS CREATES BREAK BETWEEN PRODUCTS */
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+/* ===== PRODUCT IMAGE ===== */
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* ===== TEXT DETAILS ===== */
+.cart-item p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+/* ===== BUTTON GROUP ===== */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* ===== BUTTON STYLE ===== */
+.btn-group button,
+.cart-item button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #3399cc;
+  color: white;
+  font-size: 13px;
+}
+
+.btn-group button:hover,
+.cart-item button:hover {
+  background-color: #2277aa;
+}
+
+/* Remove button special style */
+.btn-group button:last-child {
+  background-color: #ff4d4d;
+}
+
+.btn-group button:last-child:hover {
+  background-color: #cc0000;
+}
+
+/* ===== SUBTOTAL ===== */
+.subtotal {
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* ===== EMPTY CART ===== */
+.cart-page.empty {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  color: #777;
+}

@@ -1,0 +1,83 @@
+/* TOP NAV BAR */
+.nav-bar {
+  height: 55px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.nav-title {
+  margin-left: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* HAMBURGER ICON */
+.menu-icon {
+  width: 28px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-icon span {
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+}
+
+/* OVERLAY */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+/* SIDE DRAWER */
+.side-drawer {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100%;
+  background: #fff;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  z-index: 20;
+  padding: 20px;
+}
+
+.side-drawer.open {
+  left: 0;
+}
+
+.side-drawer h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* CATEGORY LIST */
+.side-drawer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-drawer li {
+  padding: 10px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.side-drawer li:hover {
+  background: #f2f2f2;
+}
